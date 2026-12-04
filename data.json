@@ -1,10 +1,10 @@
 {
-  "last_signal": null,
-  "last_price": 3648.0,
-  "last_sl": 3657.81,
-  "last_tp1": 3634.92,
-  "last_tp2": 3625.11,
-  "last_time": "2026-11-30 13:20",
+  "last_signal": "SELL_W",
+  "last_price": 3638.82,
+  "last_sl": 3650.7,
+  "last_tp1": 3622.98,
+  "last_tp2": 3611.1,
+  "last_time": "2026-12-04 09:58",
   "history": [],
   "total": 94,
   "wins": 41,
@@ -16,8 +16,8 @@
   "last_report_date": "2026-11-28",
   "consecutive_losses": 0,
   "breaker_until": null,
-  "last_check": "2026-12-03 19:27",
-  "last_reason": "خارج ساعات التداول المسموحة",
+  "last_check": "2026-12-04 09:58",
+  "last_reason": "إشارة مُرسلة: SELL_W",
   "tp1_hit": false,
   "tp2_hit": false,
   "trade_history": [
@@ -108,7 +108,7 @@
     933.9
   ],
   "profit_factor": null,
-  "last_tp3": 3608.76,
+  "last_tp3": 3591.3,
   "tg_test": true,
   "tg_test_error": ""
 }
