@@ -1,23 +1,31 @@
 {
-  "last_signal": "BUY_W",
+  "last_signal": null,
   "last_price": 3803.7,
   "last_sl": 3798.54,
   "last_tp1": 3810.58,
   "last_tp2": 3815.74,
   "last_time": "2026-12-06 23:36",
   "history": [],
-  "total": 95,
+  "total": 96,
   "wins": 41,
-  "losses": 54,
+  "losses": 55,
   "min_score": 3,
-  "week_signals": 0,
+  "week_signals": 1,
   "week_wins": 0,
-  "week_trades": [],
+  "week_trades": [
+    {
+      "sig": "BUY_W",
+      "entry": 3803.7,
+      "exit": 3768.53446,
+      "pips": -351.7,
+      "result": "LOSS"
+    }
+  ],
   "last_report_date": "2026-12-05",
-  "consecutive_losses": 1,
+  "consecutive_losses": 2,
   "breaker_until": null,
-  "last_check": "2026-12-06 23:36",
-  "last_reason": "إشارة مُرسلة: BUY_W",
+  "last_check": "2026-12-07 04:41",
+  "last_reason": "خارج ساعات التداول المسموحة",
   "tp1_hit": false,
   "tp2_hit": false,
   "trade_history": [
@@ -106,7 +114,8 @@
     -573.0,
     593.4,
     933.9,
-    -1272.5
+    -1272.5,
+    -351.7
   ],
   "profit_factor": null,
   "last_tp3": 3824.34,
