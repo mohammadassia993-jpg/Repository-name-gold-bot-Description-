@@ -16,8 +16,8 @@
   "last_report_date": "2026-12-19",
   "consecutive_losses": 2,
   "breaker_until": null,
-  "last_check": "2026-12-20 22:33",
-  "last_reason": "خارج ساعات التداول المسموحة",
+  "last_check": "2026-12-21 01:35",
+  "last_reason": "مرفوضة (BUY_W): D1 هابط — لا شراء عكس الاتجاه اليومي",
   "tp1_hit": false,
   "tp2_hit": false,
   "trade_history": [
