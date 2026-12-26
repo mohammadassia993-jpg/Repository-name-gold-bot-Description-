@@ -10,18 +10,10 @@
   "wins": 41,
   "losses": 56,
   "min_score": 3,
-  "week_signals": 1,
+  "week_signals": 0,
   "week_wins": 0,
-  "week_trades": [
-    {
-      "sig": "SELL",
-      "entry": 3598.05712,
-      "exit": 3615.97637,
-      "pips": -179.2,
-      "result": "LOSS"
-    }
-  ],
-  "last_report_date": "2026-12-19",
+  "week_trades": [],
+  "last_report_date": "2026-12-26",
   "consecutive_losses": 3,
   "breaker_until": null,
   "last_check": "2026-12-25 20:40",
